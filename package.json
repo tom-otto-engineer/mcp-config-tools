@@ -1,0 +1,19 @@
+{
+  "name": "mcp-config-tools",
+  "version": "1.0.0",
+  "description": "Check an MCP config for Claude Desktop, Cursor, VS Code, Windsurf, Codex or Claude Code, and convert it between those apps.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://mcpshelf.co/tools/mcp-config-validator",
+  "bin": { "mcp-config-tools": "src/cli.ts" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["mcp", "model-context-protocol", "mcp-config", "claude-desktop", "cursor", "vscode", "codex", "windsurf"],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
